@@ -1,0 +1,638 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DRIVEPRO — профессиональный автосервис. Диагностика, обслуживание, ремонт и детейлинг автомобилей.">
+  <meta name="theme-color" content="#0b0b0d">
+
+  <title>DRIVEPRO — Премиальный автосервис</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-logo">DRIVE<span>PRO</span></div>
+    <div class="preloader-line"><span></span></div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+
+      <a href="#home" class="logo" aria-label="DRIVEPRO — главная">
+        DRIVE<span>PRO</span><small> AUTO SERVICE</small>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav-link active">Главная</a>
+        <a href="#services" class="nav-link">Услуги</a>
+        <a href="#about" class="nav-link">О компании</a>
+        <a href="#prices" class="nav-link">Цены</a>
+        <a href="#gallery" class="nav-link">Галерея</a>
+        <a href="#reviews" class="nav-link">Отзывы</a>
+        <a href="#contacts" class="nav-link">Контакты</a>
+        <a href="#booking" class="nav-mobile-cta">Записаться</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+79990000000" class="header-phone">+7 (999) 000-00-00</a>
+        <a href="#booking" class="btn btn-small">Записаться</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle"
+              aria-label="Открыть меню" aria-expanded="false"
+              aria-controls="nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="hero-label reveal">
+          <span class="status-dot"></span>
+          ПРЕМИАЛЬНЫЙ АВТОСЕРВИС
+        </div>
+
+        <h1 class="hero-title reveal">
+          ВАШ АВТОМОБИЛЬ.<br>
+          <span>НАША СТРАСТЬ.</span>
+        </h1>
+
+        <p class="hero-description reveal">
+          Профессиональное обслуживание и ремонт автомобилей.
+          Технологии, опыт и внимание к каждой детали.
+        </p>
+
+        <div class="hero-buttons reveal">
+          <a href="#booking" class="btn">
+            Записаться на сервис <span>↗</span>
+          </a>
+          <a href="#services" class="btn btn-outline">
+            Наши услуги
+          </a>
+        </div>
+
+        <div class="hero-bottom reveal">
+          <div class="hero-stat">
+            <strong><span class="counter" data-target="12">0</span>+</strong>
+            <span>ЛЕТ ОПЫТА</span>
+          </div>
+          <div class="hero-stat">
+            <strong><span class="counter" data-target="3500">0</span>+</strong>
+            <span>ДОВОЛЬНЫХ КЛИЕНТОВ</span>
+          </div>
+          <div class="hero-stat">
+            <strong><span class="counter" data-target="98">0</span>%</strong>
+            <span>КЛИЕНТОВ РЕКОМЕНДУЮТ</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#services" class="scroll-indicator">
+        <span></span> ЛИСТАЙТЕ ВНИЗ
+      </a>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services-section" id="services">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <span class="eyebrow">ЧТО МЫ ПРЕДЛАГАЕМ</span>
+            <h2>НАШИ <span>УСЛУГИ</span></h2>
+          </div>
+          <p>Комплексный подход к обслуживанию вашего автомобиля — от диагностики до сложного ремонта.</p>
+        </div>
+
+        <div class="services-grid">
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="assets/images/02-diagnostics.jpg" alt="Диагностика автомобиля" loading="lazy"
+              <span class="service-number">01</span>
+            </div>
+            <div class="service-info">
+              <h3>Диагностика</h3>
+              <p>Компьютерная проверка систем автомобиля и поиск неисправностей.</p>
+              <a href="#booking" class="text-link">Подробнее <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="assets/images/03-oil-service.jpg" alt="Техническое обслуживание" loading="lazy">>
+              <span class="service-number">02</span>
+            </div>
+            <div class="service-info">
+              <h3>ТО автомобиля</h3>
+              <p>Замена масла, фильтров и расходных материалов по регламенту.</p>
+              <a href="#booking" class="text-link">Подробнее <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="assets/images/04-engine-repair.jpg" alt="Ремонт двигателя" loading="lazy">
+              <span class="service-number">03</span>
+            </div>
+            <div class="service-info">
+              <h3>Ремонт двигателя</h3>
+              <p>Обслуживание и ремонт двигателей с использованием профессионального оборудования.</p>
+              <a href="#booking" class="text-link">Подробнее <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="assets/images/09-suspension.jpg" alt="Ремонт подвески" loading="lazy">
+              <span class="service-number">04</span>
+            </div>
+            <div class="service-info">
+              <h3>Ремонт подвески</h3>
+              <p>Проверка ходовой части, устранение стуков и восстановление управляемости.</p>
+              <a href="#booking" class="text-link">Подробнее <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="assets/images/10-tire-service.jpg">
+              <span class="service-number">05</span>
+            </div>
+            <div class="service-info">
+              <h3>Шиномонтаж</h3>
+              <p>Смена шин, балансировка колёс и проверка давления.</p>
+              <a href="#booking" class="text-link">Подробнее <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="assets/images/11-detailing.jpg">
+              <span class="service-number">06</span>
+            </div>
+            <div class="service-info">
+              <h3>Детейлинг</h3>
+              <p>Полировка кузова, уход за салоном и защита лакокрасочного покрытия.</p>
+              <a href="#booking" class="text-link">Подробнее <span>↗</span></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+
+        <div class="about-image reveal">
+          <img src="assets/images/17-specialists.jpg">
+          <div class="about-image-label">
+            <strong>DRIVEPRO</strong>
+            <span>КАЧЕСТВО В КАЖДОЙ ДЕТАЛИ</span>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="eyebrow">НЕМНОГО О НАС</span>
+          <h2>МЫ ЗНАЕМ,<br>ЧТО <span>ВАЖНО</span><br>ДЛЯ ВАС</h2>
+
+          <p>
+            DRIVEPRO — современный автосервис, созданный для тех,
+            кто ценит свой автомобиль. Мы объединяем опыт мастеров,
+            современное оборудование и ответственный подход к работе.
+          </p>
+
+          <p>
+            Наша задача — не просто устранить неисправность,
+            а обеспечить надёжность и комфорт вашего автомобиля.
+          </p>
+
+          <div class="about-features">
+            <div class="feature-item">
+              <span class="feature-icon">✓</span>
+              <div>
+                <strong>Опытные мастера</strong>
+                <small>Профессионалы своего дела</small>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✓</span>
+              <div>
+                <strong>Современное оборудование</strong>
+                <small>Точная диагностика и ремонт</small>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✓</span>
+              <div>
+                <strong>Прозрачные цены</strong>
+                <small>Без скрытых платежей</small>
+              </div>
+            </div>
+          </div>
+
+          <a href="#booking" class="btn">Доверить нам автомобиль <span>↗</span></a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PRICES -->
+    <section class="section prices-section" id="prices">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <span class="eyebrow">ПРОЗРАЧНОСТЬ И ЧЕСТНОСТЬ</span>
+            <h2>НАШИ <span>ЦЕНЫ</span></h2>
+          </div>
+          <p>Предварительная стоимость популярных услуг. Точная цена определяется после диагностики.</p>
+        </div>
+
+        <div class="price-list reveal">
+
+          <div class="price-row">
+            <div class="price-name">
+              <span>01</span>
+              <strong>Компьютерная диагностика</strong>
+            </div>
+            <span class="price-value">от 1 500 ₽</span>
+            <a href="#booking" class="price-action">↗</a>
+          </div>
+
+          <div class="price-row">
+            <div class="price-name">
+              <span>02</span>
+              <strong>Замена моторного масла</strong>
+            </div>
+            <span class="price-value">от 2 000 ₽</span>
+            <a href="#booking" class="price-action">↗</a>
+          </div>
+
+          <div class="price-row">
+            <div class="price-name">
+              <span>03</span>
+              <strong>Замена тормозных колодок</strong>
+            </div>
+            <span class="price-value">от 2 500 ₽</span>
+            <a href="#booking" class="price-action">↗</a>
+          </div>
+
+          <div class="price-row">
+            <div class="price-name">
+              <span>04</span>
+              <strong>Развал-схождение</strong>
+            </div>
+            <span class="price-value">от 3 000 ₽</span>
+            <a href="#booking" class="price-action">↗</a>
+          </div>
+
+          <div class="price-row">
+            <div class="price-name">
+              <span>05</span>
+              <strong>Полировка кузова</strong>
+            </div>
+            <span class="price-value">от 8 000 ₽</span>
+            <a href="#booking" class="price-action">↗</a>
+          </div>
+
+          <div class="price-row">
+            <div class="price-name">
+              <span>06</span>
+              <strong>Комплексное ТО</strong>
+            </div>
+            <span class="price-value">от 5 000 ₽</span>
+            <a href="#booking" class="price-action">↗</a>
+          </div>
+
+        </div>
+
+        <p class="price-note">* Цены указаны для демонстрационного проекта и не являются реальным прайс-листом.</p>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <span class="eyebrow">РЕЗУЛЬТАТ НАШЕЙ РАБОТЫ</span>
+            <h2>ГАЛЕРЕЯ <span>РАБОТ</span></h2>
+          </div>
+          <p>Внимание к деталям, профессионализм и результат, которым можно гордиться.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-item gallery-large reveal" data-gallery="0" aria-label="Увеличить фотографию автомобиля">
+            <img src="assets/images/12-work-1.jpg">
+            <span class="gallery-overlay"><span>Смотреть фото ↗</span></span>
+          </button>
+
+          <button class="gallery-item reveal" data-gallery="1" aria-label="Увеличить фотографию">
+            <img src="assets/images/13-work-2.jpg">
+            <span class="gallery-overlay"><span>Смотреть фото ↗</span></span>
+          </button>
+
+          <button class="gallery-item reveal" data-gallery="2" aria-label="Увеличить фотографию">
+            <img src="assets/images/14-work-3.jpg">
+            <span class="gallery-overlay"><span>Смотреть фото ↗</span></span>
+          </button>
+
+          <button class="gallery-item reveal" data-gallery="3" aria-label="Увеличить фотографию">
+            <img src="assets/images/15-work-4.jpg">
+            <span class="gallery-overlay"><span>Смотреть фото ↗</span></span>
+          </button>
+
+          <button class="gallery-item reveal" data-gallery="4" aria-label="Увеличить фотографию">
+            <img src="assets/images/16-work-5.jpg">
+            <span class="gallery-overlay"><span>Смотреть фото ↗</span></span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <span class="eyebrow">МНЕНИЕ НАШИХ КЛИЕНТОВ</span>
+            <h2>ЧТО О НАС <span>ГОВОРЯТ</span></h2>
+          </div>
+
+          <div class="review-controls">
+            <button class="slider-btn" id="reviewPrev" aria-label="Предыдущий отзыв">←</button>
+            <button class="slider-btn" id="reviewNext" aria-label="Следующий отзыв">→</button>
+          </div>
+        </div>
+
+        <div class="reviews-window reveal">
+          <div class="reviews-track" id="reviewsTrack">
+
+            <article class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p>«Отличный сервис! Быстро нашли проблему, подробно объяснили, что нужно сделать. Всё выполнено качественно и в срок.»</p>
+              <div class="review-author">
+                <div class="review-avatar">АК</div>
+                <div>
+                  <strong>Александр К.</strong>
+                  <small>BMW 5 Series</small>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p>«Понравился подход к клиенту. Никаких лишних услуг, всё прозрачно и профессионально. Теперь обслуживаюсь только здесь.»</p>
+              <div class="review-author">
+                <div class="review-avatar">МВ</div>
+                <div>
+                  <strong>Максим В.</strong>
+                  <small>Mercedes-Benz E-Class</small>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p>«Делал полировку кузова. Результат превзошёл ожидания. Машина выглядит потрясающе. Спасибо команде DRIVEPRO!»</p>
+              <div class="review-author">
+                <div class="review-avatar">ДС</div>
+                <div>
+                  <strong>Дмитрий С.</strong>
+                  <small>Porsche Panamera</small>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="review-dots" id="reviewDots" aria-label="Выбрать отзыв"></div>
+        <p class="demo-note">* Отзывы вымышлены и используются для демонстрации интерфейса.</p>
+
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="section booking-section" id="booking">
+      <div class="container booking-grid">
+
+        <div class="booking-content reveal">
+          <span class="eyebrow">МЫ ГОТОВЫ ПОМОЧЬ</span>
+          <h2>ЗАПИШИТЕСЬ<br>НА <span>СЕРВИС</span></h2>
+          <p>Оставьте заявку, и наш специалист свяжется с вами для уточнения деталей и подтверждения записи.</p>
+
+          <div class="booking-contact">
+            <span class="booking-contact-icon">☎</span>
+            <div>
+              <small>ПОЗВОНИТЕ НАМ</small>
+              <a href="tel:+79990000000">+7 (999) 000-00-00</a>
+            </div>
+          </div>
+
+          <div class="booking-contact">
+            <span class="booking-contact-icon">◷</span>
+            <div>
+              <small>ВРЕМЯ РАБОТЫ</small>
+              <strong>Ежедневно: 09:00 — 21:00</strong>
+            </div>
+          </div>
+        </div>
+
+        <form class="booking-form reveal" id="bookingForm" novalidate>
+          <h3>Оставить заявку</h3>
+          <p>Заполните форму — это займёт не больше минуты.</p>
+
+          <div class="form-group">
+            <label for="name">Ваше имя *</label>
+            <input type="text" id="name" name="name" placeholder="Например, Александр" autocomplete="name" required minlength="2" maxlength="60">
+            <small class="field-error" id="nameError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Номер телефона *</label>
+            <input type="tel" id="phone" name="phone" placeholder="+7 (999) 123-45-67" autocomplete="tel" required>
+            <small class="field-error" id="phoneError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="car">Ваш автомобиль</label>
+            <input type="text" id="car" name="car" placeholder="Например, BMW X5">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="service">Услуга *</label>
+              <select id="service" name="service" required>
+                <option value="">Выберите услугу</option>
+                <option value="Диагностика">Диагностика</option>
+                <option value="Техническое обслуживание">Техническое обслуживание</option>
+                <option value="Ремонт двигателя">Ремонт двигателя</option>
+                <option value="Ремонт подвески">Ремонт подвески</option>
+                <option value="Шиномонтаж">Шиномонтаж</option>
+                <option value="Детейлинг">Детейлинг</option>
+                <option value="Другая услуга">Другая услуга</option>
+              </select>
+              <small class="field-error" id="serviceError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="date">Желаемая дата</label>
+              <input type="date" id="date" name="date">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Комментарий</label>
+            <textarea id="message" name="message" rows="3" placeholder="Расскажите, что случилось с автомобилем..."></textarea>
+          </div>
+
+          <label class="privacy-check">
+            <input type="checkbox" id="privacy" required>
+            <span>Я согласен на обработку персональных данных *</span>
+          </label>
+          <small class="field-error" id="privacyError"></small>
+
+          <button type="submit" class="btn form-submit">
+            Отправить заявку <span>↗</span>
+          </button>
+
+          <small class="form-disclaimer">Демонстрационная форма. Данные не отправляются на сервер.</small>
+        </form>
+
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="section contacts-section" id="contacts">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <span class="eyebrow">МЫ ВСЕГДА НА СВЯЗИ</span>
+            <h2>НАШИ <span>КОНТАКТЫ</span></h2>
+          </div>
+          <p>Будем рады видеть вас в DRIVEPRO. Свяжитесь с нами удобным способом.</p>
+        </div>
+
+        <div class="contacts-grid">
+
+          <div class="contact-card reveal">
+            <span class="contact-icon">⌖</span>
+            <small>НАШ АДРЕС</small>
+            <strong>г. Москва, ул. Автомобильная, 15</strong>
+          </div>
+
+          <div class="contact-card reveal">
+            <span class="contact-icon">☎</span>
+            <small>ТЕЛЕФОН</small>
+            <strong><a href="tel:+79990000000">+7 (999) 000-00-00</a></strong>
+          </div>
+
+          <div class="contact-card reveal">
+            <span class="contact-icon">◷</span>
+            <small>ГРАФИК РАБОТЫ</small>
+            <strong>Ежедневно, 09:00–21:00</strong>
+          </div>
+
+          <div class="contact-card reveal">
+            <span class="contact-icon">✉</span>
+            <small>ЭЛЕКТРОННАЯ ПОЧТА</small>
+            <strong><a href="mailto:info@drivepro.example">info@drivepro.example</a></strong>
+          </div>
+
+        </div>
+
+        <div class="map-placeholder reveal">
+          <div class="map-placeholder-content">
+            <span class="map-pin">⌖</span>
+            <strong>DRIVEPRO AUTO SERVICE</strong>
+            <span>г. Москва, ул. Автомобильная, 15</span>
+            <small>Демонстрационный адрес</small>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+      <div class="container final-cta-inner reveal">
+        <div>
+          <span class="eyebrow">DRIVEPRO AUTO SERVICE</span>
+          <h2>ПОРА ПОЗАБОТИТЬСЯ<br>О <span>ВАШЕМ АВТОМОБИЛЕ</span></h2>
+        </div>
+        <a href="#booking" class="btn">Записаться сейчас <span>↗</span></a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-top">
+        <a href="#home" class="logo footer-logo">
+          DRIVE<span>PRO</span><small> AUTO SERVICE</small>
+        </a>
+
+        <p>Профессиональный уход за автомобилем.<br>Качество, которому можно доверять.</p>
+
+        <a href="tel:+79990000000" class="footer-phone">+7 (999) 000-00-00</a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear"></span> DRIVEPRO. Все права защищены.</span>
+        <a href="#home">Вернуться наверх ↑</a>
+        <span class="footer-demo">Учебный демонстрационный проект</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- GALLERY LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Закрыть">×</button>
+    <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" aria-label="Предыдущее фото">‹</button>
+    <img src="" alt="Увеличенная фотография" id="lightboxImage">
+    <button class="lightbox-arrow lightbox-next" id="lightboxNext" aria-label="Следующее фото">›</button>
+    <span class="lightbox-counter" id="lightboxCounter"></span>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast-icon">✓</span>
+    <span id="toastMessage">Готово!</span>
+    <button class="toast-close" id="toastClose" aria-label="Закрыть уведомление">×</button>
+  </div>
+
+</body>
+</html>
